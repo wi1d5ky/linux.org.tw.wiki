@@ -24,6 +24,9 @@ Fedora對於使用者而言，是一套功能完備、更新快速的免費作�
 |:-------:|:------------:|:-----------:|:------:|
 |  15.04  | 2015年4月23日 |     apt     |   deb  |
 
+基於 Debian。
+有許多基於 Ubuntu 的衍生發行版，像是 [elementary OS](https://elementary.io/zh_TW/) 或是 [Linux Mint](http://www.linuxmint.com/)
+
 ## CentOS
 
 | 最新版本 |    發布日期   | 套件管理工具  | 安裝包 |
